@@ -9,3 +9,10 @@
 .card p{flex:1;opacity:.85;font-size:.98rem;line-height:1.45}
 .pick{margin-top:.4rem;align-self:flex-start;font:600 .95rem var(--b);color:inherit;background:transparent;border:2px solid currentColor;border-radius:999px;padding:.55rem 1.2rem;cursor:pointer;transition:transform .25s}
 .pick:active{transform:scale(.94)}
+
+/* foto menu */
+.ph{margin:-1.3rem -1.3rem .3rem;aspect-ratio:4/3;overflow:hidden;background:rgba(255,250,240,.08)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .8s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.ph img.ok{opacity:1;transform:none}
+@media(hover:hover){.card:hover .ph img.ok{transform:scale(1.06)}}
+@media(prefers-reduced-motion:reduce){.ph img{transition:none;transform:none}}
